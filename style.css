@@ -772,7 +772,7 @@ select:focus, input:focus {
 }
 
 @media (max-width: 30rem) {
-    body { min-height: 100dvh; min-height: 100vh; }
+    body { min-height: 100vh; min-height: 100dvh; }
 
     .container { padding: 0.5rem; }
 
